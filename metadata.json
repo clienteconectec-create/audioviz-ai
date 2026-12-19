@@ -1,0 +1,8 @@
+{
+  "name": "AudioViz AI - Transforma Áudio em Arte",
+  "description": "Uma aplicação que converte arquivos de áudio em imagens realistas geradas por IA, analisando o contexto e o sentimento do som.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
